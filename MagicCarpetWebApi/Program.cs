@@ -1,6 +1,6 @@
 ﻿using MagicCarpetBusinessLogic.Implementations;
 using MagicCarpetContracts.AdapterContracts;
-using MagicCarpetContracts.BuisnessLogicContracts;
+using MagicCarpetContracts.BusinessLogicContracts;
 using MagicCarpetContracts.BusinessLogicContracts;
 using MagicCarpetContracts.Infrastructure;
 using MagicCarpetContracts.StoragesContracts;

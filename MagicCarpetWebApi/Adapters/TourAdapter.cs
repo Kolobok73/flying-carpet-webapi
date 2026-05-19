@@ -2,7 +2,7 @@
 using MagicCarpetContracts.AdapterContracts;
 using MagicCarpetContracts.AdapterContracts.OperationResponses;
 using MagicCarpetContracts.BindingModels;
-using MagicCarpetContracts.BuisnessLogicContracts;
+using MagicCarpetContracts.BusinessLogicContracts;
 using MagicCarpetContracts.DataModels;
 using MagicCarpetContracts.Exceptions;
 using MagicCarpetContracts.ViewModels;

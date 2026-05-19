@@ -1,5 +1,5 @@
 ﻿using MagicCarpetBusinessLogic.Implementations;
-using MagicCarpetContracts.BuisnessLogicContracts;
+using MagicCarpetContracts.BusinessLogicContracts;
 using MagicCarpetContracts.DataModels;
 using MagicCarpetContracts.Exceptions;
 using MagicCarpetContracts.StoragesContracts;

@@ -5,7 +5,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace MagicCarpetContracts.BuisnessLogicContracts;
+namespace MagicCarpetContracts.BusinessLogicContracts;
 
 public interface ISaleBusinessLogicContract
 {

@@ -1,7 +1,7 @@
 ﻿using AutoMapper;
 using MagicCarpetContracts.AdapterContracts.OperationResponses;
 using MagicCarpetContracts.AdapterContracts;
-using MagicCarpetContracts.BuisnessLogicContracts;
+using MagicCarpetContracts.BusinessLogicContracts;
 using MagicCarpetContracts.Exceptions;
 using MagicCarpetContracts.ViewModels;
 using MagicCarpetContracts.DataModels;
