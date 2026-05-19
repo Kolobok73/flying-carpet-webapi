@@ -1,0 +1,30 @@
+# .NET build output
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+
+# Visual Studio
+.vs/
+.vscode/
+
+# Rider / JetBrains
+.idea/
+
+# OS junk
+.DS_Store
+Thumbs.db
+~$*
+*.tmp
+
+# Logs
+*.log
+
+# NuGet
+*.nupkg
+packages/
+
+# Archives
+*.rar
+*.zip
